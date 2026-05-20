@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "208826362468",
+    "project_id": "daily-dairy-9768a",
+    "storage_bucket": "daily-dairy-9768a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:208826362468:android:494623ac63b655ab8ccd71",
+        "android_client_info": {
+          "package_name": "com.example.dailydiaryfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkRK9gbQ7_MrKMbFHxZUfhHjMaNDWJ3M4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
